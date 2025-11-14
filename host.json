@@ -1,0 +1,11 @@
+{
+  "version": "2.0",
+  "logging": {
+    "logLevel": {
+      "Default": "Information",
+      "Function": "Information",
+      "Host.Results": "Information",
+      "Worker": "Information"
+    }
+  }
+}
